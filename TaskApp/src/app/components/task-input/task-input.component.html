@@ -1,0 +1,11 @@
+
+<div class="input-container">
+  <input 
+    type="text" 
+    [(ngModel)]="newTask" 
+    placeholder="Escribe una nueva tarea..."
+    (keyup.enter)="addTask()"
+    class="task-input"
+  />
+  <button (click)="addTask()" class="add-btn">Añadir Tarea</button>
+</div>
